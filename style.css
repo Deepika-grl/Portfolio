@@ -1,0 +1,197 @@
+/* Reset default browser styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Times New Roman';
+}
+
+/* Body */
+body {
+  background-color: #fdfdfd;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Header / Navbar */
+header {
+  background: #333;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header nav ul {
+  list-style: none;
+  display: flex;
+  text-align: center;
+  flex-wrap: wrap;
+}
+
+header nav ul li {
+  margin: 0 15px;
+}
+
+header nav ul li a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+header nav ul li a:hover {
+  color: #00bcd4;
+}
+
+/* Sections */
+section {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+section h1 {
+  font-size: 28px;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+/* Home Section */
+#home {
+  background: #00bcd4;
+  color: white;
+  padding: 100px 20px;
+}
+
+#home h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+#home p {
+  font-size: 20px;
+  margin-bottom: 20px;
+}
+
+#home img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 5px solid white;
+  margin-top: 20px;
+}
+
+/* Resume Section */
+#resume a {
+  text-decoration: none;
+}
+
+#resume button {
+  padding: 10px 20px;
+  margin-top: 10px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#resume button:hover {
+  background: #00bcd4;
+}
+
+/* Skills Section */
+#skills h3 {
+  margin-top: 20px;
+  color: #00bcd4;
+}
+
+#skills p {
+  margin-top: 8px;
+}
+
+/* Projects Section */
+#projects h3 {
+  margin-top: 30px;
+  color: #00bcd4;
+}
+
+#projects p {
+  margin: 10px 0;
+}
+
+#projects a {
+  display: inline-block;
+  margin-top: 8px;
+  padding: 8px 15px;
+  background: #333;
+  color: white;
+  text-decoration: none;
+  border-radius: 5px;
+  transition: 0.3s;
+}
+
+#projects a:hover {
+  background: #00bcd4;
+}
+
+/* Education Section */
+#education p {
+  margin: 8px 0;
+}
+
+/* Contact Section */
+#contact p {
+  margin: 10px 0;
+  font-size: 18px;
+}
+
+#contact a {
+  color: #00bcd4;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Contact Form */
+form {
+  max-width: 500px;
+  margin: 20px auto 0 auto;
+  text-align: left;
+}
+
+form label {
+  display: block;
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+form input, form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-top: 5px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+form button {
+  padding: 10px 20px;
+  margin-top: 15px;
+  background: #333;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+form button:hover {
+  background: #00bcd4;
+}
